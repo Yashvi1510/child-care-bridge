@@ -1,0 +1,589 @@
+
+.ai-section {
+    width: 100%;
+    padding: 100px 30px;
+
+    background:
+        radial-gradient(
+            circle at 15% 50%,
+            #e7faf6 0%,
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #f7fcfb 0%,
+            #ffffff 70%
+        );
+
+    overflow: hidden;
+}
+
+.ai-container {
+    max-width: 1280px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 80px;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.ai-content {
+    max-width: 620px;
+}
+
+.ai-badge {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 9px 16px;
+
+    background: #e9f8f5;
+
+    border: 1px solid #d4f0ea;
+
+    border-radius: 30px;
+
+    color: #229b8b;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    margin-bottom: 22px;
+}
+
+.ai-badge svg {
+    font-size: 14px;
+}
+
+.ai-content h2 {
+    margin: 0;
+
+    color: #193b52;
+
+    font-size: clamp(36px, 4vw, 55px);
+
+    line-height: 1.12;
+
+    letter-spacing: -1.5px;
+}
+
+.ai-content h2 span {
+    display: block;
+
+    color: #22ad99;
+}
+
+.ai-description {
+    max-width: 570px;
+
+    margin: 24px 0 0;
+
+    color: #687b89;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.ai-features {
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+
+    margin-top: 32px;
+}
+
+.ai-feature {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.ai-feature-icon {
+    width: 45px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eaf8f6;
+
+    color: #22a995;
+
+    border-radius: 13px;
+
+    font-size: 18px;
+}
+
+.ai-feature strong {
+    display: block;
+
+    color: #29495d;
+
+    font-size: 14px;
+}
+
+.ai-feature span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #81919c;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.ai-primary-btn {
+    margin-top: 34px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 11px;
+
+    padding: 14px 23px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #22ad99;
+
+    color: #ffffff;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 25px rgba(34, 173, 153, 0.23);
+
+    transition: 0.3s ease;
+}
+
+.ai-primary-btn:hover {
+    transform: translateY(-3px);
+
+    background: #188f7d;
+
+    box-shadow:
+        0 15px 30px rgba(34, 173, 153, 0.28);
+}
+
+.ai-primary-btn svg {
+    transition: transform 0.3s ease;
+}
+
+.ai-primary-btn:hover svg {
+    transform: translateX(4px);
+}
+
+/* =========================
+   VISUAL
+========================= */
+
+.ai-visual {
+    min-height: 530px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ai-glow {
+    position: absolute;
+
+    width: 430px;
+    height: 430px;
+
+    border-radius: 50%;
+
+    background: #dff7f2;
+
+    animation: aiGlow 5s ease-in-out infinite;
+}
+
+.ai-main-card {
+    width: 360px;
+
+    padding: 35px 30px;
+
+    position: relative;
+
+    z-index: 2;
+
+    background: #ffffff;
+
+    border: 1px solid #e4eff0;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 25px 70px rgba(37, 74, 90, 0.13);
+
+    animation: aiCardFloat 4s ease-in-out infinite;
+}
+
+.ai-robot-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+
+    background: #eaf8f6;
+
+    color: #22a995;
+
+    font-size: 31px;
+}
+
+.ai-card-title {
+    text-align: center;
+
+    color: #29495d;
+
+    font-size: 21px;
+
+    font-weight: 700;
+}
+
+.ai-card-subtitle {
+    margin-top: 5px;
+
+    text-align: center;
+
+    color: #82919b;
+
+    font-size: 12px;
+}
+
+/* =========================
+   PROGRESS
+========================= */
+
+.ai-progress {
+    margin-top: 28px;
+
+    padding: 17px;
+
+    border-radius: 15px;
+
+    background: #f7fbfa;
+}
+
+.ai-progress-header {
+    display: flex;
+    justify-content: space-between;
+
+    color: #647886;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+.ai-progress-bar {
+    height: 8px;
+
+    margin-top: 10px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background: #e1efec;
+}
+
+.ai-progress-bar span {
+    display: block;
+
+    width: 75%;
+    height: 100%;
+
+    border-radius: inherit;
+
+    background: #22ad99;
+
+    animation: aiProgress 3s ease-in-out infinite alternate;
+}
+
+/* =========================
+   SUGGESTION
+========================= */
+
+.ai-suggestion {
+    margin-top: 18px;
+
+    padding: 15px;
+
+    display: flex;
+
+    gap: 12px;
+
+    border-radius: 15px;
+
+    background: #f9fbfc;
+}
+
+.ai-suggestion-icon {
+    width: 38px;
+    height: 38px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background: #fff6df;
+
+    color: #e2a52b;
+}
+
+.ai-suggestion strong {
+    display: block;
+
+    color: #365264;
+
+    font-size: 12px;
+}
+
+.ai-suggestion p {
+    margin: 4px 0 0;
+
+    color: #87949d;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+}
+
+/* =========================
+   FLOATING CARDS
+========================= */
+
+.ai-floating-card {
+    position: absolute;
+
+    z-index: 4;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 12px 15px;
+
+    background: #ffffff;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 15px 40px rgba(37, 74, 90, 0.12);
+
+    color: #22a995;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    animation: aiFloating 4s ease-in-out infinite;
+}
+
+.ai-floating-card svg {
+    font-size: 17px;
+}
+
+.ai-card-one {
+    top: 75px;
+    left: 10px;
+}
+
+.ai-card-two {
+    right: 5px;
+    bottom: 80px;
+
+    animation-delay: 1.2s;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes aiGlow {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.06);
+    }
+}
+
+@keyframes aiCardFloat {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+@keyframes aiFloating {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes aiProgress {
+    from {
+        width: 65%;
+    }
+
+    to {
+        width: 80%;
+    }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 950px) {
+    .ai-container {
+        grid-template-columns: 1fr;
+
+        gap: 55px;
+
+        text-align: center;
+    }
+
+    .ai-content {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    .ai-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ai-features {
+        max-width: 500px;
+
+        margin-left: auto;
+        margin-right: auto;
+
+        text-align: left;
+    }
+
+    .ai-primary-btn {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ai-visual {
+        min-height: 500px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+    .ai-section {
+        padding: 65px 20px;
+    }
+
+    .ai-content h2 {
+        font-size: 34px;
+    }
+
+    .ai-description {
+        font-size: 14px;
+    }
+
+    .ai-main-card {
+        width: 310px;
+
+        padding: 28px 22px;
+    }
+
+    .ai-glow {
+        width: 350px;
+        height: 350px;
+    }
+
+    .ai-floating-card {
+        transform: scale(0.82);
+    }
+
+    .ai-card-one {
+        left: -10px;
+    }
+
+    .ai-card-two {
+        right: -10px;
+    }
+}
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .ai-section *,
+    .ai-section *::before,
+    .ai-section *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+  }

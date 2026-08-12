@@ -1,0 +1,80 @@
+.professionals-section {
+  background: #f8fbfa;
+}
+
+.professionals-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 22px;
+}
+
+.professional-card {
+  background: #ffffff;
+
+  padding: 32px;
+
+  border-radius: 17px;
+
+  border: 1px solid #edf2f1;
+}
+
+.professional-icon {
+  width: 58px;
+  height: 58px;
+
+  border-radius: 14px;
+
+  background: #e8f7f2;
+
+  color: #269b7d;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 20px;
+}
+
+.professional-card h3 {
+  color: #304b45;
+
+  margin: 0 0 10px;
+
+  font-size: 19px;
+}
+
+.professional-card p {
+  color: #7e8b8c;
+
+  font-size: 13px;
+
+  line-height: 1.7;
+
+  margin-bottom: 20px;
+}
+
+.professional-card a {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  text-decoration: none;
+
+  color: #269b7d;
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+
+  .professionals-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,133 @@
+/* =========================================================
+   CAREBRIDGE FLOATING AI CHATBOT WIDGET STYLES
+   ========================================================= */
+
+.carebridge-floating-widget {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 99999;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    pointer-events: none;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.floating-chatbot-overlay-panel {
+    pointer-events: auto;
+    margin-bottom: 14px;
+    animation: floatingPopUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.floating-chatbot-toggle-btn {
+    pointer-events: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 20px 12px 16px;
+    background: linear-gradient(135deg, #0d9488 0%, #10b981 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    box-shadow: 0 8px 26px rgba(16, 185, 129, 0.42), 0 2px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    user-select: none;
+    outline: none;
+}
+
+.floating-chatbot-toggle-btn:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 12px 32px rgba(16, 185, 129, 0.55), 0 4px 10px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(135deg, #0f766e 0%, #059669 100%);
+}
+
+.floating-chatbot-toggle-btn.active {
+    padding: 14px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    justify-content: center;
+    background: #475569;
+    box-shadow: 0 6px 20px rgba(71, 85, 105, 0.4);
+}
+
+.floating-chatbot-toggle-btn.active:hover {
+    background: #334155;
+    transform: scale(1.05);
+}
+
+.toggle-icon-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.toggle-icon.bot-icon {
+    font-size: 1.35rem;
+    color: #ffffff;
+}
+
+.toggle-icon.close-icon {
+    font-size: 1.15rem;
+    color: #ffffff;
+}
+
+.floating-badge-ping {
+    position: absolute;
+    top: -2px;
+    right: -3px;
+    width: 9px;
+    height: 9px;
+    background: #22c55e;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    animation: pingAnimation 1.8s infinite;
+}
+
+.floating-cta-text {
+    font-size: 0.92rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: #ffffff;
+}
+
+@keyframes pingAnimation {
+    0% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 7px rgba(34, 197, 94, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+    }
+}
+
+@keyframes floatingPopUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 640px) {
+    .carebridge-floating-widget {
+        bottom: 18px;
+        right: 18px;
+    }
+
+    .floating-chatbot-toggle-btn {
+        padding: 12px 14px;
+    }
+
+    .floating-cta-text {
+        font-size: 0.84rem;
+    }
+}

@@ -1,0 +1,248 @@
+.parent-cart-page {
+    min-height: 100%;
+    background: #f6faf9;
+    color: #284641;
+}
+
+.parent-cart-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 25px;
+}
+
+.parent-cart-heading span {
+    color: #32a596;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.parent-cart-heading h1 {
+    margin: 6px 0 0;
+    font-size: 30px;
+}
+
+.cart-count {
+    background: #e3f5f1;
+    color: #298f83;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.parent-cart-layout {
+    display: grid;
+    grid-template-columns: 1fr 330px;
+    gap: 20px;
+}
+
+.parent-cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.parent-cart-item {
+    display: grid;
+    grid-template-columns: 90px 1fr auto auto;
+    align-items: center;
+    gap: 15px;
+
+    background: white;
+    border: 1px solid #e3edeb;
+    border-radius: 16px;
+    padding: 13px;
+}
+
+.parent-cart-item img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.cart-item-main small {
+    color: #32a596;
+    font-size: 9px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.cart-item-main h3 {
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+.cart-item-main strong {
+    color: #258f82;
+}
+
+.cart-quantity {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.cart-quantity button {
+    width: 28px;
+    height: 28px;
+
+    border: 1px solid #d9e8e5;
+    border-radius: 50%;
+
+    background: #f6fbfa;
+    color: #348f84;
+
+    cursor: pointer;
+}
+
+.cart-quantity span {
+    font-weight: 700;
+}
+
+.cart-item-total {
+    min-width: 90px;
+    text-align: right;
+    font-weight: 800;
+    color: #2b4b46;
+}
+
+.cart-item-total button {
+    display: block;
+    margin: 8px 0 0 auto;
+
+    border: none;
+    background: transparent;
+
+    color: #cf7d82;
+    cursor: pointer;
+}
+
+.parent-cart-summary {
+    height: fit-content;
+
+    background: white;
+    border: 1px solid #e1ece9;
+    border-radius: 18px;
+    padding: 23px;
+}
+
+.parent-cart-summary > span {
+    color: #32a596;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.parent-cart-summary h2 {
+    margin: 7px 0 20px;
+}
+
+.parent-cart-summary > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.parent-cart-summary p {
+    color: #71827e;
+}
+
+.parent-cart-summary strong {
+    color: #2b4945;
+}
+
+.parent-cart-summary hr {
+    border: none;
+    border-top: 1px solid #edf1f0;
+}
+
+.cart-grand-total strong {
+    color: #258f82;
+    font-size: 22px;
+}
+
+.checkout-button {
+    width: 100%;
+    margin-top: 20px;
+
+    border: none;
+    border-radius: 12px;
+    padding: 13px;
+
+    background: #32a596;
+    color: white;
+
+    cursor: pointer;
+    font-weight: 700;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.parent-cart-empty,
+.parent-cart-status {
+    min-height: 350px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: white;
+    border-radius: 18px;
+
+    text-align: center;
+}
+
+.parent-cart-empty svg {
+    color: #32a596;
+    font-size: 50px;
+}
+
+.parent-cart-empty p {
+    color: #748580;
+}
+
+.parent-cart-empty button,
+.parent-cart-status button {
+    border: none;
+    background: #32a596;
+    color: white;
+
+    padding: 11px 18px;
+    border-radius: 20px;
+
+    cursor: pointer;
+}
+
+.parent-cart-status svg {
+    color: #32a596;
+    font-size: 30px;
+}
+
+@media (max-width: 900px) {
+    .parent-cart-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .parent-cart-item {
+        grid-template-columns: 70px 1fr;
+    }
+
+    .parent-cart-item img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .cart-quantity,
+    .cart-item-total {
+        grid-column: 2;
+    }
+}

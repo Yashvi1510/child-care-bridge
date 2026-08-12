@@ -1,0 +1,174 @@
+.services-section {
+  padding: 90px 7%;
+
+  background: #ffffff;
+}
+
+/* HEADING */
+
+.section-heading {
+  text-align: center;
+
+  max-width: 700px;
+
+  margin: 0 auto 50px;
+}
+
+.section-heading p {
+  margin: 0 0 10px;
+
+  color: #2b9b7d;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  margin: 0;
+
+  color: #24483d;
+
+  font-size: 40px;
+}
+
+.section-heading span {
+  display: block;
+
+  margin-top: 15px;
+
+  color: #718078;
+
+  font-size: 16px;
+}
+
+/* CARDS */
+
+.service-grid {
+  max-width: 1100px;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.service-card {
+  padding: 35px 30px;
+
+  background: #ffffff;
+
+  border: 1px solid #e9efec;
+
+  border-radius: 16px;
+
+  text-align: center;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.05);
+
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* ICON */
+
+.service-icon {
+  width: 65px;
+  height: 65px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  font-size: 30px;
+
+  font-weight: bold;
+}
+
+.hospital-icon {
+  background: #e8f6f1;
+
+  color: #2b9b7d;
+}
+
+.care-icon {
+  background: #fff0f3;
+
+  color: #e76f8b;
+}
+
+.doctor-icon {
+  background: #eef2ff;
+
+  color: #6878d9;
+}
+
+/* CONTENT */
+
+.service-card h3 {
+  margin: 0 0 12px;
+
+  color: #29463d;
+
+  font-size: 21px;
+}
+
+.service-card p {
+  margin: 0;
+
+  color: #718078;
+
+  font-size: 15px;
+
+  line-height: 1.7;
+}
+
+.service-card a {
+  display: inline-block;
+
+  margin-top: 20px;
+
+  color: #2b9b7d;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-section {
+    padding: 70px 5%;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+}

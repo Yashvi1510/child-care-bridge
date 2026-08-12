@@ -1,0 +1,704 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+
+/* =========================================
+   CAREBRIDGE AI — THERAPISTS PAGE
+========================================= */
+
+.therapists-page {
+    --primary: #0284c7;
+    --primary-dark: #0369a1;
+    --primary-light: #e0f2fe;
+    --teal: #14b8a6;
+    --teal-dark: #0f766e;
+    --text-navy: #0f172a;
+    --text-body: #334155;
+    --text-muted: #64748b;
+    --border: #e2e8f0;
+    --surface: #ffffff;
+    --bg-light: #f8fafc;
+
+    width: 100%;
+    min-height: 100vh;
+    background: #f8fafc;
+    color: var(--text-navy);
+    font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.therapists-page *,
+.therapists-page *::before,
+.therapists-page *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.therapists-hero {
+    position: relative;
+    padding: 78px max(6%, calc((100% - 1240px) / 2));
+    background:
+        radial-gradient(circle at 85% 20%, #e0f2fe 0, transparent 38%),
+        linear-gradient(135deg, #f0f9ff 0%, #ffffff 50%, #f0fdf4 100%);
+    overflow: hidden;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.therapists-hero-content {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.35fr 0.85fr;
+    align-items: center;
+    gap: 48px;
+}
+
+.hero-text {
+    max-width: 700px;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border: 1px solid #bae6fd;
+    border-radius: 50px;
+    background: #ffffff;
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.08);
+}
+
+.hero-text h1 {
+    margin: 20px 0 16px;
+    color: var(--text-navy);
+    font-size: clamp(34px, 4.2vw, 56px);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -1.5px;
+}
+
+.hero-text h1 span {
+    display: block;
+    color: var(--primary);
+}
+
+.hero-text > p {
+    max-width: 620px;
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.therapists-hero-cta-wrap {
+    margin-top: 26px;
+}
+
+.therapists-hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 24px;
+    border-radius: 12px;
+    background: var(--primary);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 22px rgba(2, 132, 199, 0.32);
+    transition: all 0.25s ease;
+}
+
+.therapists-hero-button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(2, 132, 199, 0.45);
+}
+
+.hero-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin-top: 28px;
+}
+
+.hero-features div {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--text-body);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.feat-check {
+    color: #16a34a;
+    font-size: 14px;
+}
+
+/* Hero Float Card */
+.hero-card {
+    justify-self: end;
+    width: 100%;
+    max-width: 340px;
+    padding: 36px 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 24px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+}
+
+.hero-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 20px;
+    border-radius: 20px;
+    background: #e0f2fe;
+    color: var(--primary);
+    font-size: 30px;
+}
+
+.hero-card h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--text-navy);
+    line-height: 1.35;
+}
+
+.hero-card p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+/* =========================================
+   DIRECTORY SECTION
+========================================= */
+
+.therapists-list-section {
+    padding: 60px max(6%, calc((100% - 1240px) / 2));
+}
+
+.therapists-container {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.section-badge-label {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.heading-text h2 {
+    margin: 0 0 6px;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text-navy);
+}
+
+.heading-text p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.therapist-total-pill {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 18px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    color: var(--primary);
+    font-size: 22px;
+}
+
+.therapist-total-pill div {
+    display: flex;
+    flex-direction: column;
+}
+
+.therapist-total-pill strong {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--text-navy);
+    line-height: 1.2;
+}
+
+.therapist-total-pill span {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+/* =========================================
+   SEARCH & FILTER PANEL
+========================================= */
+
+.therapists-filter-panel {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+}
+
+.therapist-search-box {
+    flex: 1;
+    min-width: 260px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.therapist-search-box .search-icon {
+    position: absolute;
+    left: 14px;
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+.therapist-search-box input {
+    width: 100%;
+    padding: 11px 16px 11px 40px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 13.5px;
+    font-family: inherit;
+    color: var(--text-navy);
+    background: #f8fafc;
+    transition: all 0.2s;
+}
+
+.therapist-search-box input:focus {
+    outline: none;
+    background: #ffffff;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+.therapist-specialty-filter {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-width: 220px;
+}
+
+.therapist-specialty-filter .filter-icon {
+    position: absolute;
+    left: 14px;
+    color: #94a3b8;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+.therapist-specialty-filter select {
+    width: 100%;
+    padding: 11px 32px 11px 38px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 13.5px;
+    font-family: inherit;
+    color: var(--text-navy);
+    background: #f8fafc;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.therapist-specialty-filter select:focus {
+    outline: none;
+    background: #ffffff;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+.therapist-clear-btn {
+    padding: 10px 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.therapist-clear-btn:hover {
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+.therapists-count-meta {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+}
+
+/* =========================================
+   GRID OF THERAPIST CARDS
+========================================= */
+
+.therapists-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 28px;
+}
+
+.therapist-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.therapist-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 36px rgba(2, 132, 199, 0.12);
+    border-color: #bae6fd;
+}
+
+/* Card Top Media & Avatar */
+.therapist-card-top-media {
+    position: relative;
+    padding: 24px 20px 14px;
+    background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.therapist-avatar-wrap {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    background: #e0f2fe;
+    border: 3px solid #ffffff;
+    box-shadow: 0 6px 16px rgba(2, 132, 199, 0.15);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.therapist-avatar-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar-fallback-icon {
+    font-size: 32px;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-fallback-icon.hidden {
+    display: none;
+}
+
+.therapist-verified-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 11px;
+    border-radius: 50px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #059669;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* Card Content */
+.therapist-card-content {
+    padding: 8px 22px 22px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.specialization-tag {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.therapist-name {
+    margin: 0 0 14px;
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--text-navy);
+    line-height: 1.35;
+}
+
+.therapist-details-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 0;
+    border-top: 1px solid #f1f5f9;
+    border-bottom: 1px solid #f1f5f9;
+    margin-bottom: 16px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12.5px;
+    color: var(--text-body);
+}
+
+.detail-icon {
+    color: var(--primary);
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+/* Card Footer: Fee & Rating */
+.therapist-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    margin-top: auto;
+}
+
+.therapist-fee-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.fee-label {
+    font-size: 10.5px;
+    color: var(--text-muted);
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.fee-amount {
+    font-size: 17px;
+    font-weight: 800;
+    color: #16a34a;
+}
+
+.therapist-rating-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    background: #fffbeb;
+    border: 1px solid #fef3c7;
+    color: #b45309;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.star-icon {
+    color: #f59e0b;
+    font-size: 13px;
+}
+
+/* Card Action Buttons */
+.therapist-actions {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 10px;
+}
+
+.btn-view-profile,
+.btn-book-appointment {
+    min-height: 44px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+}
+
+.btn-view-profile {
+    background: #ffffff;
+    border-color: #cbd5e1;
+    color: var(--text-body);
+}
+
+.btn-view-profile:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+    color: var(--text-navy);
+}
+
+.btn-book-appointment {
+    background: var(--primary);
+    color: #ffffff;
+    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.25);
+}
+
+.btn-book-appointment:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(2, 132, 199, 0.38);
+}
+
+/* =========================================
+   STATES (LOADING, ERROR, EMPTY)
+========================================= */
+
+.therapists-loading,
+.therapists-empty,
+.therapists-error {
+    text-align: center;
+    padding: 60px 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+
+.therapists-spinner {
+    width: 44px;
+    height: 44px;
+    border: 4px solid #e2e8f0;
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    margin: 0 auto 16px;
+    animation: spinTherapist 0.9s linear infinite;
+}
+
+@keyframes spinTherapist {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.therapists-loading h3,
+.therapists-empty h3,
+.therapists-error h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-navy);
+}
+
+.therapists-loading p,
+.therapists-empty p,
+.therapists-error p {
+    margin: 0 0 18px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+}
+
+.empty-icon {
+    font-size: 44px;
+    color: #cbd5e1;
+    margin-bottom: 14px;
+}
+
+.btn-retry-therapists {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: var(--primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-retry-therapists:hover {
+    background: var(--primary-dark);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 992px) {
+    .therapists-hero-content {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .hero-card {
+        justify-self: start;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    .therapists-hero {
+        padding: 50px 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .therapists-list-section {
+        padding: 40px 16px;
+    }
+
+    .therapists-filter-panel {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .therapists-grid {
+        grid-template-columns: 1fr;
+    }
+}

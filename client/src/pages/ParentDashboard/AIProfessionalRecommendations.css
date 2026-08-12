@@ -1,0 +1,276 @@
+.ai-professional-page {
+    padding: 10px 0 50px;
+}
+
+.ai-professional-hero {
+    padding: 40px;
+    border-radius: 28px;
+    background: linear-gradient(
+        135deg,
+        #eef2ff,
+        #fdf2f8
+    );
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+
+.ai-professional-hero span,
+.ai-explanation-card span,
+.recommendation-title span {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.ai-professional-hero h1 {
+    font-size: 34px;
+    max-width: 700px;
+    margin: 10px 0;
+}
+
+.ai-professional-hero p {
+    max-width: 700px;
+    color: #667085;
+    line-height: 1.7;
+}
+
+.ai-professional-hero small {
+    color: #7c3aed;
+}
+
+.ai-professional-icon {
+    width: 120px;
+    height: 120px;
+    border-radius: 35px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+}
+
+.ai-child-selector {
+    margin-top: 25px;
+    padding: 24px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns:
+        1fr
+        300px
+        auto;
+    gap: 20px;
+    align-items: center;
+}
+
+.ai-child-selector > div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.ai-child-selector > div > svg {
+    font-size: 35px;
+}
+
+.ai-child-selector span {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #6b7280;
+}
+
+.ai-child-selector h2 {
+    margin: 3px 0 0;
+}
+
+.ai-child-selector select {
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #dfe3ea;
+    outline: none;
+}
+
+.ai-child-selector button {
+    border: none;
+    background: #5b5ce2;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.ai-child-selector button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.ai-professional-error {
+    margin-top: 20px;
+    padding: 15px;
+    background: #fff1f2;
+    color: #be123c;
+    border-radius: 12px;
+}
+
+.ai-explanation-card {
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 20px;
+    background: white;
+    border: 1px solid #e6e8ef;
+    display: flex;
+    gap: 18px;
+}
+
+.ai-explanation-card > div:first-child {
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.ai-explanation-card h2 {
+    margin: 5px 0 8px;
+}
+
+.ai-explanation-card p {
+    color: #667085;
+    line-height: 1.7;
+}
+
+.ai-explanation-card small {
+    color: #8a94a6;
+}
+
+.ai-recommendation-columns {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.recommendation-column {
+    background: white;
+    border: 1px solid #e6e8ef;
+    border-radius: 22px;
+    padding: 25px;
+}
+
+.recommendation-title {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.recommendation-title > svg {
+    font-size: 30px;
+}
+
+.recommendation-title h2 {
+    margin: 5px 0;
+    font-size: 20px;
+}
+
+.recommendation-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.recommendation-tags span {
+    padding: 8px 12px;
+    background: #f1f3ff;
+    color: #4f46e5;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.recommended-professional {
+    display: flex;
+    gap: 14px;
+    padding: 15px;
+    border: 1px solid #edf0f5;
+    border-radius: 15px;
+    margin-bottom: 12px;
+}
+
+.recommended-avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 15px;
+    background: #eef2ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.recommended-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.recommended-content {
+    flex: 1;
+}
+
+.recommended-content h3 {
+    margin: 0 0 4px;
+}
+
+.recommended-content > span {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.recommended-content > div {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 8px 0;
+    font-size: 12px;
+}
+
+.recommended-content > div svg {
+    color: #f5b400;
+}
+
+.recommended-content a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.view-all-professionals {
+    display: flex;
+    justify-content: space-between;
+    padding: 13px;
+    border-radius: 12px;
+    background: #f5f6ff;
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .ai-child-selector,
+    .ai-recommendation-columns {
+        grid-template-columns: 1fr;
+    }
+}
