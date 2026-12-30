@@ -1,4 +1,5 @@
 import User from "../models/User.js";
+import uploadBufferToCloudinary from "../utils/cloudinaryUpload.js";
 
 // ======================================================
 // GET MY PROFILE
@@ -240,7 +241,7 @@ export const uploadProfilePhoto = async (req, res) => {
             });
         }
 
-        const filePath = `/uploads/${req.file.filename}`;
+        const filePath = await uploadBufferToCloudinary(req.file, "profiles");
         const user = await User.findById(req.user._id);
 
         if (!user) {

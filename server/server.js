@@ -1,11 +1,4 @@
-import dotenv from "dotenv";
-
-// ======================================================
-// LOAD ENVIRONMENT VARIABLES FIRST
-// ======================================================
-
-dotenv.config();
-
+import "dotenv/config";
 // ======================================================
 // IMPORTS
 // ======================================================
@@ -121,9 +114,29 @@ connectDB();
 // CORS CONFIGURATION
 // ======================================================
 
+const allowedOrigins = [
+    "http://localhost:5173",
+    ...(process.env.CLIENT_URL || "")
+        .split(",")
+        .map((url) => url.trim().replace(/\/+$/, ""))
+        .filter(Boolean),
+];
+
 app.use(
     cors({
-        origin: "http://localhost:5173",
+        origin: (origin, callback) => {
+            if (!origin) {
+                return callback(null, true);
+            }
+
+            const normalizedOrigin = origin.replace(/\/+$/, "");
+
+            if (allowedOrigins.includes(normalizedOrigin)) {
+                return callback(null, true);
+            }
+
+            return callback(new Error("Not allowed by CORS"));
+        },
         credentials: true,
     })
 );

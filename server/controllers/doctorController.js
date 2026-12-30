@@ -4,6 +4,7 @@ import Therapist from "../models/Therapist.js";
 import User from "../models/User.js";
 import Appointment from "../models/Appointment.js";
 import Child from "../models/Child.js";
+import uploadBufferToCloudinary from "../utils/cloudinaryUpload.js";
 
 // Only doctors verified by the admin and active on the platform
 const getVerifiedDoctorQuery = () => ({
@@ -452,7 +453,7 @@ export const submitDoctorVerificationProof = async (req, res) => {
 
         // If file was uploaded via multer diskStorage
         if (req.file) {
-            documentUrl = `/uploads/${req.file.filename}`;
+            documentUrl = await uploadBufferToCloudinary(req.file, "verification/doctors");
         }
 
         if (!documentUrl && !req.file && !user.verificationDocument) {
@@ -843,7 +844,7 @@ export const uploadProofDocument = async (req, res) => {
             });
         }
 
-        const fileUrl = `/uploads/${req.file.filename}`;
+        const fileUrl = await uploadBufferToCloudinary(req.file, "verification/doctors");
 
         return res.status(200).json({
             success: true,

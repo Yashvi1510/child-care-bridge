@@ -1,5 +1,6 @@
 import mongoose from "mongoose";
 import Child from "../models/Child.js";
+import uploadBufferToCloudinary from "../utils/cloudinaryUpload.js";
 
 
 // ==========================================
@@ -417,7 +418,7 @@ export const uploadChildPhoto = async (req, res) => {
             });
         }
 
-        const filePath = `/uploads/${req.file.filename}`;
+        const filePath = await uploadBufferToCloudinary(req.file, "children");
         child.profileImage = filePath;
         await child.save();
 

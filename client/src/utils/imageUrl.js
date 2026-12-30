@@ -1,28 +1,34 @@
-/**
- * Resolves full URL for uploaded assets and images.
- * Handles relative paths (/uploads/..), base64 data URIs, blob URLs, and external URLs.
- */
+const API_BASE_URL = (
+    import.meta.env.VITE_API_URL || "http://localhost:5000/api"
+).replace(/\/+$/, "");
+
+const BACKEND_URL = API_BASE_URL.replace(/\/api$/i, "");
+
 export const getImageUrl = (imagePath) => {
     if (!imagePath) return "";
+
+    const path = String(imagePath).trim();
+
     if (
-        imagePath.startsWith("http://") ||
-        imagePath.startsWith("https://") ||
-        imagePath.startsWith("data:") ||
-        imagePath.startsWith("blob:")
+        path.startsWith("http://") ||
+        path.startsWith("https://") ||
+        path.startsWith("data:") ||
+        path.startsWith("blob:")
     ) {
-        return imagePath;
+        return path;
     }
 
-    let cleanPath = String(imagePath).replace(/\\/g, "/").trim();
+    let cleanPath = path.replace(/\\/g, "/");
+
     if (!cleanPath.startsWith("/")) {
         cleanPath = `/${cleanPath}`;
     }
+
     if (!cleanPath.startsWith("/uploads/")) {
         cleanPath = `/uploads${cleanPath}`;
     }
 
-    return `http://localhost:5000${cleanPath}`;
+    return `${BACKEND_URL}${cleanPath}`;
 };
 
 export default getImageUrl;
-

@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { getImageUrl } from "../../utils/imageUrl";
 import { useNavigate } from "react-router-dom";
 import {
     FaUserCheck,
@@ -73,8 +74,8 @@ function AdminProfessionals() {
             newStatus === "verified"
                 ? `Verify and approve ${pro.name} as a certified ${pro.role}?`
                 : newStatus === "rejected"
-                ? `Reject verification for ${pro.name}?`
-                : `Reset verification status for ${pro.name} back to pending?`;
+                    ? `Reject verification for ${pro.name}?`
+                    : `Reset verification status for ${pro.name} back to pending?`;
         if (!window.confirm(confirmMsg)) return;
 
         try {
@@ -245,9 +246,8 @@ function AdminProfessionals() {
                                         </td>
                                         <td>
                                             <span
-                                                className={`badge-pill ${
-                                                    p.role === "doctor" ? "badge-warning" : "badge-info"
-                                                }`}
+                                                className={`badge-pill ${p.role === "doctor" ? "badge-warning" : "badge-info"
+                                                    }`}
                                             >
                                                 {p.role === "doctor" ? <FaUserMd /> : <FaUserNurse />}
                                                 {p.role}
@@ -266,13 +266,12 @@ function AdminProfessionals() {
                                         <td>₹{p.consultationFee || 0}</td>
                                         <td>
                                             <span
-                                                className={`badge-pill ${
-                                                    p.verificationStatus === "verified"
+                                                className={`badge-pill ${p.verificationStatus === "verified"
                                                         ? "badge-success"
                                                         : p.verificationStatus === "rejected"
-                                                        ? "badge-danger"
-                                                        : "badge-warning"
-                                                }`}
+                                                            ? "badge-danger"
+                                                            : "badge-warning"
+                                                    }`}
                                             >
                                                 {p.verificationStatus || "pending"}
                                             </span>
@@ -402,11 +401,7 @@ function AdminProfessionals() {
                                             <span style={{ fontSize: "13px", color: "#475569", marginLeft: "6px" }}>Medical License / Certificate</span>
                                         </div>
                                         <a
-                                            href={
-                                                selectedPro.verificationDocument.startsWith("http")
-                                                    ? selectedPro.verificationDocument
-                                                    : `http://localhost:5000${selectedPro.verificationDocument.startsWith("/") ? "" : "/"}${selectedPro.verificationDocument}`
-                                            }
+                                            href={getImageUrl(selectedPro.verificationDocument)}
                                             target="_blank"
                                             rel="noopener noreferrer"
                                             className="admin-btn admin-btn-sm admin-btn-primary"

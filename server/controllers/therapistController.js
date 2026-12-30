@@ -11,6 +11,7 @@ import TherapyProductRecommendation from "../models/TherapyProductRecommendation
 import Progress from "../models/Progress.js";
 import Product from "../models/Product.js";
 import Notification from "../models/Notification.js";
+import uploadBufferToCloudinary from "../utils/cloudinaryUpload.js";
 
 // Only therapists verified by admin and active on platform
 const getVerifiedTherapistQuery = () => ({
@@ -422,7 +423,7 @@ export const uploadProofDocument = async (req, res) => {
             });
         }
 
-        const filePath = `/uploads/${req.file.filename}`;
+        const filePath = await uploadBufferToCloudinary(req.file, "verification/therapists");
         res.json({
             success: true,
             filePath,
@@ -446,7 +447,7 @@ export const submitTherapistVerificationProof = async (req, res) => {
 
         let documentPath = profile.verificationDocument;
         if (req.file) {
-            documentPath = `/uploads/${req.file.filename}`;
+            documentPath = await uploadBufferToCloudinary(req.file, "verification/therapists");
         } else if (req.body.verificationDocument) {
             documentPath = req.body.verificationDocument;
         }

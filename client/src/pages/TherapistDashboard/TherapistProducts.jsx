@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { getImageUrl } from "../../utils/imageUrl";
 import {
     FaBoxOpen,
     FaSearch,
@@ -175,11 +176,7 @@ const TherapistProducts = () => {
                                     <div className="product-img-box">
                                         {primaryImage ? (
                                             <img
-                                                src={
-                                                    primaryImage.startsWith("http") || primaryImage.startsWith("data:")
-                                                        ? primaryImage
-                                                        : `http://localhost:5000${primaryImage}`
-                                                }
+                                               src={getImageUrl(primaryImage)}
                                                 alt={prod.name}
                                                 onError={(e) => {
                                                     e.currentTarget.style.display = "none";

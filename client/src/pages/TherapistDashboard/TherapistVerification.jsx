@@ -1,3 +1,4 @@
+import { getImageUrl } from "../../utils/imageUrl";
 import React, { useState, useEffect } from "react";
 import {
     FaUserShield,
@@ -234,7 +235,7 @@ const TherapistVerification = ({ user, onVerificationUpdated }) => {
                     </div>
                     {existingDoc && (
                         <a
-                            href={existingDoc.startsWith("http") ? existingDoc : `http://localhost:5000${existingDoc}`}
+                            href={getImageUrl(existingDoc)}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="btn-view-doc"
